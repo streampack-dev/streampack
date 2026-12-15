@@ -7,43 +7,45 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.1</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <flattenPluginVersion>1.8.0</flattenPluginVersion>
+        <flattenPluginVersion>1.10.1</flattenPluginVersion>
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
-        <springBootVersion>4.1.1</springBootVersion>
-        <!-- Ahead of Boot 4.1.1's own, for security fixes; drop each once Boot's catches up. -->
-        <tomcat.version>11.0.27</tomcat.version>
-        <jackson-bom.version>3.2.3</jackson-bom.version>
-        <jackson-2-bom.version>2.22.3</jackson-2-bom.version>
-        <kotlinVersion>2.4.21</kotlinVersion>
+        <springBootVersion>4.2.0</springBootVersion>
+        <!-- Ahead of Boot 4.2.0's own, for security fixes; drop each once Boot's catches up. -->
+        <tomcat.version>11.0.30</tomcat.version>
+        <jackson-bom.version>3.3.1</jackson-bom.version>
+        <jackson-2-bom.version>2.23.1</jackson-2-bom.version>
+        <kotlinVersion>2.5.0</kotlinVersion>
+        <!-- Boot's own Kotlin BOM follows ours, so kotlin-reflect and the rest match the compiler. -->
+        <kotlin.version>${kotlinVersion}</kotlin.version>
         <!-- PostgreSQL major version production runs; Testcontainers URLs read it as @postgresVersion@. -->
         <postgresVersion>18</postgresVersion>
         <rainbowgumVersion>1.0.1</rainbowgumVersion>
         <testcontainersVersion>2.0.5</testcontainersVersion>
-        <springdocVersion>3.1.1</springdocVersion>
-        <surefireVersion>3.6.0</surefireVersion>
+        <springdocVersion>3.3.0</springdocVersion>
+        <surefireVersion>3.7.0</surefireVersion>
         <spotlessVersion>3.10.4</spotlessVersion>
-        <jacocoVersion>0.8.15</jacocoVersion>
+        <jacocoVersion>0.8.16</jacocoVersion>
         <jjwtVersion>0.13.0</jjwtVersion>
-        <greenmailVersion>2.1.14</greenmailVersion>
+        <greenmailVersion>2.1.18</greenmailVersion>
         <flexmarkVersion>0.64.8</flexmarkVersion>
         <kittehVersion>9.0.0</kittehVersion>
-        <jsoupVersion>1.23.2</jsoupVersion>
+        <jsoupVersion>1.24.1</jsoupVersion>
         <!-- GraalJS runs Pele, the Mermaid renderer, inside the JVM (#252); interpreted on Temurin. -->
-        <graalPolyglotVersion>25.4.4.1.1</graalPolyglotVersion>
-        <romeVersion>2.1.0</romeVersion>
-        <jdaVersion>6.7.0</jdaVersion>
-        <slackSdkVersion>1.52.0</slackSdkVersion>
+        <graalPolyglotVersion>25.6.5.1</graalPolyglotVersion>
+        <romeVersion>2.1.2</romeVersion>
+        <jdaVersion>6.8.0</jdaVersion>
+        <slackSdkVersion>1.59.0</slackSdkVersion>
         <githubApiVersion>1.330</githubApiVersion>
-        <springAiVersion>2.0.1</springAiVersion>
-        <gitCommitIdVersion>10.0.1</gitCommitIdVersion>
-        <dokkaVersion>2.2.0</dokkaVersion>
+        <springAiVersion>2.1.0</springAiVersion>
+        <gitCommitIdVersion>10.1.0</gitCommitIdVersion>
+        <dokkaVersion>2.3.1</dokkaVersion>
     </properties>
 
     <groupId>dev.streampack</groupId>
