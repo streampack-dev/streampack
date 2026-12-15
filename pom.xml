@@ -30,7 +30,7 @@
         <testcontainersVersion>2.0.5</testcontainersVersion>
         <springdocVersion>3.3.0</springdocVersion>
         <surefireVersion>3.7.0</surefireVersion>
-        <spotlessVersion>3.10.4</spotlessVersion>
+        <spotlessVersion>3.12.0</spotlessVersion>
         <jacocoVersion>0.8.16</jacocoVersion>
         <jjwtVersion>0.13.0</jjwtVersion>
         <greenmailVersion>2.1.18</greenmailVersion>
